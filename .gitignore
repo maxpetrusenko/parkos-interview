@@ -1,0 +1,6 @@
+.interview.env
+.interview_state.json
+public_results.json
+__pycache__/
+.pytest_cache/
+.ruff_cache/
