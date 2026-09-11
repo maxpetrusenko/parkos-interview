@@ -1,0 +1,26 @@
+# Riverside — one morning, app-side structured events only. Arrival order == line order.
+{"id": "evt_001", "type": "app.reservation", "ts": "2026-09-10T07:00:00Z", "source": "app", "payload": {"reservation_id": "res_101", "spot": "A4", "plate": "ABC123", "start": "2026-09-10T08:00:00Z", "end": "2026-09-10T12:00:00Z", "amount": 1800}}
+{"id": "evt_002", "type": "app.reservation", "ts": "2026-09-10T07:05:00Z", "source": "app", "payload": {"reservation_id": "res_102", "spot": "E1", "plate": "EVX900", "start": "2026-09-10T08:30:00Z", "end": "2026-09-10T10:30:00Z", "amount": 2400}}
+{"id": "evt_003", "type": "app.reservation", "ts": "2026-09-10T07:10:00Z", "source": "app", "payload": {"reservation_id": "res_103", "spot": "A7", "plate": "JKL456", "start": "2026-09-10T09:00:00Z", "end": "2026-09-10T11:00:00Z", "amount": 1200}}
+{"id": "evt_004", "type": "app.payment", "ts": "2026-09-10T07:11:00Z", "source": "app", "payload": {"payment_ref": "pay_501", "plate": "JKL456", "amount": 1200, "reservation_id": "res_103"}}
+{"id": "evt_005", "type": "app.checkin", "ts": "2026-09-10T08:02:00Z", "source": "app", "payload": {"spot": "A4", "plate": "ABC123", "reservation_id": "res_101"}}
+{"id": "evt_006", "type": "app.payment", "ts": "2026-09-10T08:02:30Z", "source": "app", "payload": {"payment_ref": "pay_502", "plate": "ABC123", "amount": 1800, "reservation_id": "res_101"}}
+{"id": "evt_006", "type": "app.payment", "ts": "2026-09-10T08:02:30Z", "source": "app", "payload": {"payment_ref": "pay_502", "plate": "ABC123", "amount": 1800, "reservation_id": "res_101"}}
+{"id": "evt_007", "type": "app.payment", "ts": "2026-09-10T08:02:31Z", "source": "app", "payload": {"payment_ref": "pay_502", "plate": "ABC123", "amount": 1800, "reservation_id": "res_101"}}
+{"id": "evt_008", "type": "app.checkin", "ts": "2026-09-10T08:31:00Z", "source": "app", "payload": {"spot": "E1", "plate": "EVX900", "reservation_id": "res_102"}}
+{"id": "evt_009", "type": "app.checkin", "ts": "2026-09-10T08:45:00Z", "source": "app", "payload": {"spot": "A4", "plate": "XYZ789"}}
+{"id": "evt_010", "type": "app.payment", "ts": "2026-09-10T08:45:20Z", "source": "app", "payload": {"payment_ref": "pay_503", "plate": "XYZ789", "amount": 1800}}
+{"id": "evt_011", "type": "app.checkin", "ts": "2026-09-10T09:01:00Z", "source": "app", "payload": {"spot": "A7", "plate": "JKL456", "reservation_id": "res_103"}}
+{"id": "evt_012", "type": "app.checkin", "ts": "2026-09-10T09:20:00Z", "source": "app", "payload": {"spot": "A8", "plate": "JKL456"}}
+{"id": "evt_013", "type": "app.checkout", "ts": "2026-09-10T09:40:00Z", "source": "app", "payload": {"spot": "E1", "plate": "EVX900"}}
+{"id": "evt_014", "type": "app.checkin", "ts": "2026-09-10T09:50:00Z", "source": "app", "payload": {"spot": "E1", "plate": "TES111"}}
+{"id": "evt_015", "type": "app.reservation", "ts": "2026-09-10T09:55:00Z", "source": "app", "payload": {"reservation_id": "res_104", "spot": "H1", "plate": "HND222", "start": "2026-09-10T10:00:00Z", "end": "2026-09-10T14:00:00Z", "amount": 3000}}
+{"id": "evt_016", "type": "app.payment", "ts": "2026-09-10T09:55:30Z", "source": "app", "payload": {"payment_ref": "pay_504", "plate": "HND222", "amount": 3000, "reservation_id": "res_104"}}
+{"id": "evt_017", "type": "app.cancel", "ts": "2026-09-10T09:58:00Z", "source": "app", "payload": {"reservation_id": "res_104"}}
+{"id": "evt_018", "type": "app.checkout", "ts": "2026-09-10T10:30:00Z", "source": "app", "payload": {"spot": "A9", "plate": "LATE55"}}
+{"id": "evt_019", "type": "app.checkin", "ts": "2026-09-10T10:20:00Z", "source": "app", "payload": {"spot": "A9", "plate": "LATE55"}}
+{"id": "evt_020", "type": "manager.approval", "ts": "2026-09-10T10:05:00Z", "source": "manager", "payload": {"approval_ref": "apr_evt_017", "decision": "approve"}}
+{"id": "evt_021", "type": "app.checkout", "ts": "2026-09-10T11:58:00Z", "source": "app", "payload": {"spot": "A4", "plate": "ABC123"}}
+{"id": "evt_022", "type": "app.checkin", "ts": "2026-09-10T12:00:00Z", "source": "app", "payload": {"spot": "A4", "plate": "MNO333"}}
+{"id": "evt_023", "type": "app.checkout", "ts": "2026-09-10T12:10:00Z", "source": "app", "payload": {"spot": "A7", "plate": "JKL456"}}
+{"id": "evt_024", "type": "system.tick", "ts": "2026-09-10T12:30:00Z", "source": "system", "payload": {}}

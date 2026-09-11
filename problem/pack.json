@@ -1,0 +1,12 @@
+{
+  "variant": "riverside-A",
+  "version": 1,
+  "phase_b_files": [
+    "TASK_B.md",
+    "docs/model_contract.md",
+    "fixtures/build_public.jsonl",
+    "fixtures/public_expected/build.json",
+    "tests/test_public_build.py",
+    "tests/checks_build.py"
+  ]
+}

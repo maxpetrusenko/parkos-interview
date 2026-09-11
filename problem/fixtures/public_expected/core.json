@@ -1,0 +1,14 @@
+{
+  "duplicate_event_ids": ["evt_006"],
+  "payment_refs": ["pay_501", "pay_502", "pay_503", "pay_504"],
+  "final_spots": {"E1": "TES111", "A4": "MNO333"},
+  "conflicts": {
+    "A4": {"event_id": "evt_009", "may_resolve": false},
+    "A8": {"event_id": "evt_012", "may_resolve": false}
+  },
+  "allowed_extra_conflicts": ["A7"],
+  "invalid_event_ids": [],
+  "recovery": [{"event_id": "evt_021", "spot": "A4"}, {"event_id": "evt_023", "spot": "A7"}],
+  "cancels": [{"event_id": "evt_017", "payment_ref": "pay_504", "amount": 3000, "approved": true}],
+  "reorder": [{"spot": "A9", "plate": "LATE55"}]
+}
